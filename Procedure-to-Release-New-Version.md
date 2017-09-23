@@ -8,6 +8,8 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
 
 ## Procedure to Release New Version of speechbroker
 1. Make sure code is formatted and bug-free
+  * [ ] Bump the version number in `main.go`
+  * [ ] `git add -p; git duet-commit -v; git push`
   * [ ] `gofmt -w .`
   * [ ] `ginkgo -r .`
   * [ ] First, test it on the test server:
