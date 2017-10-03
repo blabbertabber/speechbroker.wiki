@@ -3,7 +3,7 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
 -  Search-replace: replace all occurrences of 1.0.1 with 1.0.2
 -  Copy the numbered steps below.
 -  Click on the Issues tab.  Click on New Issue.  
--  Title the new issue Bump to 1.0.2.  Paste the numbered steps into the Issue.
+-  Title the new issue "Bump to 1.0.2".  Paste the numbered steps into the Issue.
 
 ============ Cut and paste everything below this line ============
 
