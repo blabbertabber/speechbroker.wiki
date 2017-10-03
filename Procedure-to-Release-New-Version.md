@@ -12,7 +12,16 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
   * [ ] Bump the version number in `main.go`
   * [ ] `gofmt -w .`
   * [ ] `ginkgo -r .`
-  * [ ] `git add -p; git duet-commit -vm":package: Release 1.0.2"; git tag 1.0.2; git push; git push --tags`
+  * [ ] 
+
+```bash
+git add -p
+git duet-commit -vm":package: Release 1.0.2"
+git tag 1.0.2
+git push
+git push --tags`
+```
+
   * [ ] Test and install it on the test server:
 
 ```bash
