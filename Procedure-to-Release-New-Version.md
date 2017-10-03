@@ -3,11 +3,11 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
 -  Search-replace: replace all occurrences of 1.0.1 with 1.0.2
 -  Copy the numbered steps below.
 -  Click on the Issues tab.  Click on New Issue.  
--  Title the new issue ":package: Release 1.0.2".  Paste the numbered steps into the Issue.
+-  Title the new issue "Release 1.0.2".  Paste the numbered steps into the Issue.
 
 ============ Cut and paste everything below this line ============
 
-## Procedure to Release New Version of speechbroker
+## 📦 Release New Version of speechbroker
 1. Make sure code is formatted and bug-free
   * [ ] Bump the version number in `main.go`
   * [ ] `gofmt -w .`
