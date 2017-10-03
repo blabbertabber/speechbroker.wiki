@@ -1,18 +1,19 @@
 Do **not** click the checkboxes on this page.  This is the template you will be copying.
--  Click on Edit and copy the numbered steps below.
+-  Click on Edit
+-  Search-replace: replace all occurrences of 1.0.1 with 1.0.2
+-  Copy the numbered steps below.
 -  Click on the Issues tab.  Click on New Issue.  
--  Title the new issue Bump to 1.0.*x*.  Paste the numbered steps into the Issue.
+-  Title the new issue Bump to 1.0.2.  Paste the numbered steps into the Issue.
 
 ============ Cut and paste everything below this line ============
-
 
 ## Procedure to Release New Version of speechbroker
 1. Make sure code is formatted and bug-free
   * [ ] Bump the version number in `main.go`
-  * [ ] `git add -p; git duet-commit -v; git push`
   * [ ] `gofmt -w .`
   * [ ] `ginkgo -r .`
-  * [ ] First, test it on the test server:
+  * [ ] `git add -p; git duet-commit -vm"bump to 1.0.2"; git tag 1.0.2; git push; git push --tags`
+  * [ ] Test and install it on the test server:
 
 ```bash
 ssh -i /c/Users/saint/.ssh/id_github saintbrendan@test.diarizer.com
@@ -32,7 +33,7 @@ sudo setcap cap_setgid+ep /usr/local/bin/speechbroker
 sudo systemctl start diarizer.service
 ```
 
-  * [ ] Next, install and test it on the production server:
+  * [ ] Test and install it on the production server:
 
 ```bash
 ssh -i /c/Users/saint/.ssh/id_github saintbrendan@diarizer.com
