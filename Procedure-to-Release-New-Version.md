@@ -12,7 +12,7 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
   * [ ] Bump the version number in `main.go`
   * [ ] `gofmt -w .`
   * [ ] `ginkgo -r .`
-  * [ ] 
+  * [ ] Add & push:
 
 ```bash
 git add -p
