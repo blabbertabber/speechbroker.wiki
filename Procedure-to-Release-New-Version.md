@@ -45,4 +45,8 @@ sudo -u diarizer ./speechbroker \
     -ibmServiceCredsPath=/etc/speechbroker/ibm_service_creds.json \
     -speedfactorsPath=/etc/speechbroker/speedfactors.json
  # run BlabberTabber, upload file, check output -- .txt files there?
+ # if not, debug and repeat
+sudo cp speechbroker /usr/local/bin/
+sudo setcap cap_setgid+ep /usr/local/bin/speechbroker
+sudo systemctl start diarizer.service
 ```
