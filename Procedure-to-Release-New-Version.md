@@ -1,9 +1,9 @@
 Do **not** click the checkboxes on this page.  This is the template you will be copying.
 -  Click on Edit
--  Search-replace: replace all occurrences of 1.0.1 with 1.0.2
+-  Search-replace: replace all occurrences of 1.0.5 with 1.0.6
 -  Copy the numbered steps below.
 -  Click on the Issues tab.  Click on New Issue.  
--  Title the new issue "Release 1.0.2".  Paste the numbered steps into the Issue.
+-  Title the new issue "Release 1.0.5".  Paste the numbered steps into the Issue.
 
 ============ Cut and paste everything below this line ============
 
@@ -16,8 +16,8 @@ Do **not** click the checkboxes on this page.  This is the template you will be 
 
 ```bash
 git add -p
-git duet-commit -vm":package: Release 1.0.2"
-git tag 1.0.2
+git duet-commit -vm":package: Release 1.0.5"
+git tag 1.0.5
 git push
 git push --tags`
 ```
