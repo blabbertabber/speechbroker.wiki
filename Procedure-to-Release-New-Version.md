@@ -19,7 +19,7 @@ git add -p
 git duet-commit -vm":package: Release 1.0.5"
 git tag 1.0.5
 git push
-git push --tags`
+git push --tags
 ```
 
   * [ ] Test and install it on the test server:
